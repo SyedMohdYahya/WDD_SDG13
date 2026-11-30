@@ -2,7 +2,9 @@ h1{
 	font-family: Arial, sans-serif;
 	text-align: center;
 	color: #2D6A4F;
+	
 }
+
 body{
 	font-family: Arial, sans-serif;
 	text-align: center;
@@ -109,4 +111,17 @@ form label{
 .btn.incorrect:hover {
     background-color: #ff9393 !important;
     color: black !important;
+}
+.text h6 {
+    text-align:left;
+    color:black;
+    font-size:22px;
+  
+}
+
+.text p {
+    text-align:left;
+    color:black;
+    overflow-wrap:break-word;
+	font-size:16px;
 }
