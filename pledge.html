@@ -19,23 +19,21 @@
 		</div>	
 		<h1>DEGREES OF IMPACT</h1>
 		<h5>Take Action Pledge -- by Abdul Qadir Naveed</h5>
-		<body>
-		<h1>this is a form for banking</h1>
-		<h4>give us your information</h4>
 		<hr>
-		<form>
-		<form>
-			<div class="left-col">
-			<label>Your name:</label>
-			<input type="text" name="name" required placeholder="John doe">
-			<label>Email address:</label>
-			<input type="email" required placeholder="abc@gmail.com">
-			<label> Date of Birth:</label>
-			<input type='date' required>
-			<label>I pledge</label>
-			<input type="radio" name="terms" value="agree" required >
-			<label style="display:inline;">agree</label>
-			</div>
+		<form name="RegForm" onsubmit="return validateForm()">
+			<p>
+				<label for="name">Name:</label>
+				<input type="text" id="name" name="Name" placeholder="John Doe"/>
+				<span id="name-error"></span>
+			</p>
+			<p>
+				<label for="email">Email:</label>
+				<input type="email" id="email" name="Email" placeholder="Johndoe@gmail.com"/>
+				<span id="email-error"></span>
+			</p>
+			<input type="checkbox" name="terms" value="agree" required>
+			<label>I pledge to reduce my carbon footprint and help fight climate change.</label>
+
 		</form>
 	</body>
 </html>
