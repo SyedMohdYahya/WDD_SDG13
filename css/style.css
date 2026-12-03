@@ -4,7 +4,6 @@ h1{
 	color: #2D6A4F;
 	
 }
-
 body{
 	font-family: Arial, sans-serif;
 	text-align: center;
@@ -30,6 +29,10 @@ nav a{
 	padding: 10px 20px;
 	color: #2D6A4F;
 }
+nav a.active{
+	color: #FF6B35;
+	font-weight: bold;
+}
 nav a:hover{
 	border-color: #FF6B35;
 	color: #FF6B35;
@@ -48,6 +51,52 @@ form label{
 	display: inline-block;
 	margin-bottom: 20px ;
 	color: black;
+}
+form span{
+	color:red;
+	font-size: 13px;
+}
+.Gallery-grid{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 10px;
+	margin: 15px;
+}
+.Gallery-grid img{
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	border-radius: 8px;
+	display: block;
+}
+@media (max-width: 700px){
+	.Gallery-grid{
+		grid-template-columns: repeat(2, 1fr);
+		gap: 8px;
+	}
+	.Gallery-grid img{
+		aspect-ratio: 1 / 1;
+	}
+	h1{
+		font-size: 26px;
+	}
+}
+@media (max-width: 450px){
+	.Gallery-grid{
+		grid-template-columns: repeat(2, 1fr);
+		gap: 6px;
+	}
+}
+.submit{
+	background: #FF6B35;
+	color: black;
+	border: 0;
+	width:150px;
+	padding:10px;
+	margin: 20px auto 0;
+	border-radius: 4px;
+	cursor: pointer;
+
 }
 .app{
 	background: #F4F6F8;
@@ -112,16 +161,21 @@ form label{
     background-color: #ff9393 !important;
     color: black !important;
 }
-.text h6 {
-    text-align:left;
-    color:black;
-    font-size:22px;
-  
+.article {
+	max-width: 1000px;
+	margin: auto;
+	text-align: left;
 }
-
-.text p {
+.article p{
+	color: black;
+	font-size: 20px;
+}
+.text {
     text-align:left;
     color:black;
-    overflow-wrap:break-word;
-	font-size:16px;
+    margin: 15px;
+}
+.text h6{
+	font-weight: 1000;
+	font-size: 24px;
 }

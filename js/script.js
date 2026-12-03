@@ -1,47 +1,47 @@
 const questions = [
 	{
-		question:"QUESTION1",
+		question:"In 2022 Taylor Swifts private jet flights caused emissions as much as these many people yearly",
 		 answers:[
-		 	{text: "answer 1", correct: false},
-		 	{text: "answer 2", correct: true},
-		 	{text: "answer 3", correct: false},
-		 	{text: "answer 4", correct: false},
+		 	{text: "126 average people", correct: false},
+		 	{text: "1,185 average people", correct: true},
+		 	{text: "649 average people", correct: false},
+		 	{text: "343 average people", correct: false},
 		 ]
 	},
 	{
-		question:"QUESTION2",
+		question:"Which of the following items are reponsible for the highest CO₂ emissions",
 		 answers:[
-		 	{text: "answer 1", correct: false},
-		 	{text: "answer 2", correct: false},
-		 	{text: "answer 3", correct: false},
-		 	{text: "answer 4", correct: true},
+		 	{text: "Plastic bottles", correct: false},
+		 	{text: "Plastic glasses", correct: false},
+		 	{text: "Glass", correct: false},
+		 	{text: "Cement", correct: true},
 		 ]
 	},
 	{
-		question:"QUESTION3",
+		question:"How much food was wasted worldwide in 2022",
 		 answers:[
-		 	{text: "answer 1", correct: false},
-		 	{text: "answer 2", correct: false},
-		 	{text: "answer 3", correct: true},
-		 	{text: "answer 4", correct: false},
+		 	{text: "10+ million tonnes", correct: false},
+		 	{text: "5+ million tonnes", correct: false},
+		 	{text: "1+ billion tonnes", correct: true},
+		 	{text: "2.5+ billion tonnes", correct: false},
 		 ]
 	},
 	{
-		question:"QUESTION4",
+		question:"Which of the following celebrity felt generous enough to donate 1,089.7 tonnes of CO₂ in just 6 months",
 		 answers:[
-		 	{text: "answer 1", correct: false},
-		 	{text: "answer 2", correct: true},
-		 	{text: "answer 3", correct: false},
-		 	{text: "answer 4", correct: false},
+		 	{text: "Taylor Swift", correct: false},
+		 	{text: "Travis Scott", correct: true},
+		 	{text: "Tom Cruise", correct: false},
+		 	{text: "Tom Holland", correct: false},
 		 ]
 	},
 	{
-		question:"QUESTION5",
+		question:"How many litres of water does it take to make ONE cotton T-Shirt",
 		 answers:[
-		 	{text: "answer 1", correct: false},
-		 	{text: "answer 2", correct: false},
-		 	{text: "answer 3", correct: true},
-		 	{text: "answer 4", correct: false},
+		 	{text: "10 litres", correct: false},
+		 	{text: "120 litres", correct: false},
+		 	{text: "2700 litres", correct: true},
+		 	{text: "230 litres", correct: false},
 		 ]
 	},
 ];
